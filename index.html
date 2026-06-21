@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Keisha ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(180deg,#fff,#ffeef5);
+overflow-x:hidden;
+color:#444;
+}
+
+.cloud{
+position:fixed;
+background:white;
+border-radius:50px;
+opacity:.5;
+filter:blur(10px);
+animation:float 30s linear infinite;
+z-index:-1;
+}
+
+.cloud:nth-child(1){
+width:250px;
+height:90px;
+top:10%;
+left:-300px;
+}
+
+.cloud:nth-child(2){
+width:180px;
+height:70px;
+top:50%;
+left:-200px;
+animation-delay:-10s;
+}
+
+.cloud:nth-child(3){
+width:220px;
+height:80px;
+top:75%;
+left:-250px;
+animation-delay:-20s;
+}
+
+@keyframes float{
+from{
+transform:translateX(0);
+}
+to{
+transform:translateX(calc(100vw + 500px));
+}
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-family:'Dancing Script',cursive;
+font-size:5rem;
+color:#ff7ca8;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:1.1rem;
+max-width:500px;
+}
+
+.btn{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+background:#ff9ebd;
+color:white;
+font-size:1rem;
+border-radius:999px;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.letter{
+max-width:800px;
+margin:80px auto;
+background:white;
+padding:40px;
+border-radius:30px;
+box-shadow:0 15px 40px rgba(255,182,193,.3);
+line-height:1.8;
+display:none;
+}
+
+.letter h2{
+font-family:'Dancing Script',cursive;
+font-size:3rem;
+color:#ff7ca8;
+margin-bottom:20px;
+}
+
+.photo-section{
+padding:60px 20px;
+text-align:center;
+display:none;
+}
+
+.polaroid{
+background:white;
+padding:15px;
+width:300px;
+margin:auto;
+border-radius:15px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+transform:rotate(-3deg);
+}
+
+.polaroid img{
+width:100%;
+border-radius:10px;
+}
+
+.polaroid p{
+margin-top:10px;
+font-style:italic;
+}
+
+.jar-section{
+padding:70px 20px;
+text-align:center;
+display:none;
+}
+
+.jar{
+font-size:120px;
+cursor:pointer;
+transition:.3s;
+}
+
+.jar:hover{
+transform:scale(1.05);
+}
+
+.wish{
+margin-top:25px;
+font-size:1.2rem;
+max-width:600px;
+margin-left:auto;
+margin-right:auto;
+}
+
+.cake-section{
+padding:80px 20px;
+text-align:center;
+display:none;
+}
+
+.cake{
+font-size:140px;
+}
+
+.candle{
+font-size:40px;
+display:block;
+margin-bottom:-40px;
+}
+
+.end{
+height:100vh;
+display:none;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+.end h1{
+font-family:'Dancing Script',cursive;
+font-size:5rem;
+color:#ff7ca8;
+}
+
+.end p{
+margin-top:15px;
+font-size:1.1rem;
+}
+
+.heart{
+position:fixed;
+color:#ff9ebd;
+animation:fall linear forwards;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="cloud"></div>
+<div class="cloud"></div>
+<div class="cloud"></div>
+
+<section class="hero">
+<h1>Happy Birthday Keisha ♡</h1>
+<p>
+A little corner of the internet made just for you.
+</p>
+
+<button class="btn" onclick="openLetter()">
+Open Letter 💌
+</button>
+</section>
+
+<div class="letter" id="letter">
+<h2>Dear Keisha,</h2>
+
+<p>
+Happy Birthday 🎂✨
+</p>
+
+<p>
+I hope this year brings you more happiness,
+more laughter, and more beautiful moments
+than you could ever imagine.
+</p>
+
+<p>
+May all your dreams slowly become reality,
+and may you always find reasons to smile,
+even on the toughest days.
+</p>
+
+<p>
+Thank you for being you.
+</p>
+
+<p>
+You deserve all the beautiful things this world can offer.
+</p>
+
+<p>
+With warm wishes,
+<br><br>
+<b>Faiz ♡</b>
+</p>
+</div>
+
+<section class="photo-section" id="photo">
+<h2 style="color:#ff7ca8;margin-bottom:30px;">
+A Special Memory 📸
+</h2>
+
+<div class="polaroid">
+<img src="keisha.jpg" alt="">
+<p>One smile can brighten an entire day ✨</p>
+</div>
+</section>
+
+<section class="jar-section" id="jar">
+<h2 style="color:#ff7ca8;">Birthday Wish Jar 🫙</h2>
+
+<div class="jar" onclick="randomWish()">
+🫙
+</div>
+
+<div class="wish" id="wish">
+Click the jar ♡
+</div>
+</section>
+
+<section class="cake-section" id="cake">
+<h2 style="color:#ff7ca8;margin-bottom:20px;">
+Make A Wish 🎂
+</h2>
+
+<span class="candle" id="flame">🕯️</span>
+<div class="cake">🎂</div>
+
+<button class="btn" onclick="blowCandle()">
+Blow Candle
+</button>
+</section>
+
+<section class="end" id="end">
+<h1>Happy Birthday Keisha ♡</h1>
+
+<p>
+May this year be filled with love,
+laughter, peace, and unforgettable memories.
+</p>
+
+<p style="margin-top:30px;">
+Made with love,<br>
+Faiz 🌷
+</p>
+</section>
+
+<script>
+
+function openLetter(){
+
+document.getElementById("letter").style.display="block";
+
+setTimeout(()=>{
+document.getElementById("photo").style.display="block";
+},600);
+
+setTimeout(()=>{
+document.getElementById("jar").style.display="block";
+},1200);
+
+setTimeout(()=>{
+document.getElementById("cake").style.display="block";
+},1800);
+
+window.scrollTo({
+top:window.innerHeight,
+behavior:"smooth"
+});
+}
+
+const wishes=[
+"May all your dreams come true ✨",
+"May happiness always find its way to you 🌷",
+"May every year become better than the last 💖",
+"You deserve all the good things in life 🎀",
+"Keep smiling, the world looks brighter with it ☁️",
+"May love and peace always surround you 🤍"
+];
+
+function randomWish(){
+document.getElementById("wish").innerText=
+wishes[Math.floor(Math.random()*wishes.length)];
+}
+
+function blowCandle(){
+
+document.getElementById("flame").innerHTML="💨";
+
+for(let i=0;i<80;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+heart.innerHTML=Math.random()>0.5?"💖":"✨";
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.top="-20px";
+
+heart.style.fontSize=
+(Math.random()*20+15)+"px";
+
+heart.style.animationDuration=
+(Math.random()*3+3)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+}
+
+setTimeout(()=>{
+document.getElementById("end").style.display="flex";
+
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:"smooth"
+});
+},1500);
+}
+
+</script>
+
+</body>
+</html>
